@@ -1,0 +1,5 @@
+packages:
+  - git: https://github.com/ScalefreeCOM/datavault4dbt.git
+    name: datavault4dbt
+    revision: 942b8092b9f1c9b7dbe8dcde30c4f3c535ab2a0e
+sha1_hash: f17479ab067954d108d349745979f1349476ae06

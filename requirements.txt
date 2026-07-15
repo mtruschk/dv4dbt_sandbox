@@ -1,0 +1,6 @@
+dbt-core==1.11.8
+dbt-fabric==1.9.9
+turbovault4dbt==0.2.7
+pyodbc
+pandas
+openpyxl

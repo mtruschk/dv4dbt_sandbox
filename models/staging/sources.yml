@@ -1,0 +1,25 @@
+version: 2
+
+sources:
+  - name: psa
+    database: stock_lakehouse
+    schema: psa
+    tables:
+      - name: base
+      - name: brand
+      - name: category
+      - name: client
+      - name: client_class
+      - name: colour
+      - name: department
+      - name: location
+      - name: manufacturer
+      - name: model
+      - name: product
+      - name: product_family
+      - name: product_line
+      - name: purchase
+      - name: region
+      - name: sub_category
+      - name: supplier
+      - name: supplier_group

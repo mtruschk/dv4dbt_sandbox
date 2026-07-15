@@ -1,0 +1,25 @@
+dv4dbt_sandbox:
+  target: dev
+  outputs:
+    dev:
+      type: fabric
+      driver: 'ODBC Driver 18 for SQL Server'
+      server: xnlmrnkuha2etf2karcaklncty-txlcyj42gtluvc3yq3vtd75eyi.datawarehouse.fabric.microsoft.com
+      port: 1433
+      database: black_warehouse
+      schema: dbo
+      authentication: ActiveDirectoryPassword
+      user: meik.truschkowski@sturmbarth.de
+      password: Mupibaer99!
+      threads: 4
+  source:
+    dev:
+      type: fabric
+      driver: 'ODBC Driver 18 for SQL Server'
+      server: xnlmrnkuha2etf2karcaklncty-txlcyj42gtluvc3yq3vtd75eyi.datawarehouse.fabric.microsoft.com
+      port: 1433
+      database: stock_lakehouse
+      schema: dbo
+      authentication: ActiveDirectoryPassword
+      user: meik.truschkowski@sturmbarth.de
+      password: Mupibaer99!
